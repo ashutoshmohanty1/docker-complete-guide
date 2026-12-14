@@ -1655,8 +1655,4 @@ Whenever you build a project, remember this workflow:
 
 **Develop → Dockerfile → Build Image → Run Container → Test → Push Image → Deploy**
 
-Keep this repository as your personal Docker reference.
-
-Even if you forget Docker after six months or one year, you can return to these notes, revise the concepts, practise the commands, and understand how Docker works again.
-
 **Happy Learning!**
