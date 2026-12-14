@@ -955,6 +955,4 @@ In simple words: Don't give more permission than necessary.
 
 ## Next Chapter
 
-**Chapter 12 — Docker Networking**
-
-We'll learn how containers communicate with each other, how Docker networks work, and how to connect frontend, backend, and database services.
+**Chapter 12 — Docker project Implementation**
